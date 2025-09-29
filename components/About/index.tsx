@@ -63,17 +63,17 @@ const About = () => {
                 <span className="mb-4 mr-4 inline-flex rounded-full bg-meta px-4.5 py-1 text-metatitle uppercase text-white ">
                   New
                 </span>{" "}
-                SaaS Boilerplate for Next.js
+                Stop Losing Revenue to Manual Processes
               </span>
               <h2 className="relative mb-6 text-3xl font-bold text-black dark:text-white xl:text-hero">
-                A Complete Solution for
-                <span className="relative inline-block before:absolute before:bottom-2.5 before:left-0 before:-z-1 before:h-3 before:w-full before:bg-titlebg dark:before:bg-titlebgdark">
-                  SaaS Startup
-                </span>
+                A Complete Solution to launch, automate, and scale your business.
+                {/* <span className="relative inline-block before:absolute before:bottom-2.5 before:left-0 before:-z-1 before:h-3 before:w-full before:bg-titlebg dark:before:bg-titlebgdark">
+                  launch, automate, and scale your business.
+                </span> */}
               </h2>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut
-                ultricies lacus non fermentum ultrices. Fusce consectetur le.
+                Simplify operations with built-in authentication, billing, 
+                and dashboards—so you can focus on growth, not setup.
               </p>
 
               <div className="mt-7.5 flex items-center gap-5">
@@ -84,9 +84,9 @@ const About = () => {
                 </div>
                 <div className="w-3/4">
                   <h3 className="mb-0.5 text-metatitle2 text-black dark:text-white">
-                    React 18, Next.js 13 and TypeScript
+                    Built for Speed & Scale
                   </h3>
-                  <p>Ut ultricies lacus non fermentum ultrices.</p>
+                  <p>Modern architecture ensures fast performance and effortless scaling.</p>
                 </div>
               </div>
               <div className="mt-7.5 flex items-center gap-5">
@@ -99,7 +99,7 @@ const About = () => {
                   <h3 className="mb-0.5 text-metatitle2 text-black dark:text-white">
                     Fully Customizable
                   </h3>
-                  <p>consectetur adipiscing elit fermentum ultricies.</p>
+                  <p>Easily adapt workflows and features to match your business needs.</p>
                 </div>
               </div>
             </motion.div>
@@ -131,34 +131,34 @@ const About = () => {
               className="animate_left md:w-1/2"
             >
               <h4 className="font-medium uppercase text-black dark:text-white">
-                Launch Your SaaS Fast
+                Automate Your Business, Faster
               </h4>
               <h2 className="relative mb-6 text-3xl font-bold text-black dark:text-white xl:text-hero">
-                Packed with All Essential {"   "}
+                Packed with All the Tools You Need {"   "}
                 <span className="relative inline-block before:absolute before:bottom-2.5 before:left-0 before:-z-1 before:h-3 before:w-full before:bg-titlebg2 dark:before:bg-titlebgdark">
                   Integrations
                 </span>
               </h2>
               <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut
-                ultricies lacus non fermentum ultrices. Fusce consectetur le.
+                From workflows to reporting, SyntraPal helps you cut manual processes, 
+                streamline operations, and scale with confidence.
               </p>
               <div>
                 <a
                   href="#"
                   className="group mt-7.5 inline-flex items-center gap-2.5 text-black hover:text-primary dark:text-white dark:hover:text-primary"
                 >
-                  <span className="duration-300 group-hover:pr-2">
+                  {/* <span className="duration-300 group-hover:pr-2">
                     Know More
-                  </span>
-                  <svg
+                  </span> */}
+                  {/* <svg
                     width="14"
                     height="14"
                     viewBox="0 0 14 14"
                     fill="currentColor"
                   >
                     <path d="M10.4767 6.16701L6.00668 1.69701L7.18501 0.518677L13.6667 7.00034L7.18501 13.482L6.00668 12.3037L10.4767 7.83368H0.333344V6.16701H10.4767Z" />
-                  </svg>
+                  </svg> */}
                 </a>
               </div>
             </motion.div>
