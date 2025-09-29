@@ -13,7 +13,7 @@ const Integration = () => {
             headerInfo={{
               title: `INTEGRATIONS`,
               subtitle: `Remotely Maintain Your Data, From Anywhere, Anytime.`,
-              description: `Lorem ipsum dolor sit amet, consectetur adipiscing elit. In convallis tortor eros. Donec vitae tortor lacus. Phasellus aliquam ante in maximus.`,
+              description: `SyntraPal connects effortlessly with the tools you already use, giving you full control over your workflows without extra setup. Whether it’s importing data, syncing with other platforms, or automating repetitive tasks, every integration is designed to keep your work flowing smoothly — wherever you are.`,
             }}
           />
 
